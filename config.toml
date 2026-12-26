@@ -1,0 +1,54 @@
+[simulation]
+seed = 42
+total_days = 1000
+checkpoint_every_days = 1
+report_every_days = 5
+
+[world]
+width = 200
+height = 200
+ticks_per_day = 200
+day_light_min = 1.0
+day_light_max = 10.0
+night_light_min = 1.0
+night_light_max = 3.0
+initial_animals = 500
+min_population = 200
+enable_refill = true
+elite_refill = true
+elite_pool_size = 5
+elite_clone_prob = 0.8
+initial_plants = 600
+
+[plants]
+spawn_prob_per_tick = 0.00039999998989515007
+grow_days = 3
+decay_days = 3
+min_nutrition = 20.0
+max_nutrition = 35.0
+poison_radius = 0
+poison_days = 2.0
+
+[animals]
+vision_range = 5
+max_age_days = 20
+reproduce_min_age_days = 2
+max_satiety = 300.0
+start_satiety = 100.0
+base_satiety_cost = 0.25
+move_satiety_cost = 0.10000000149011612
+turn_satiety_cost = 0.019999999552965164
+sleep_cost_divisor = 3.0
+wake_ticks = 10
+poison_satiety_loss = 1.5
+death_poison_radius = 0
+death_poison_days = 2.0
+
+[mutation]
+weight_prob = 0.07999999821186066
+weight_std = 0.15000000596046448
+weight_clamp = 5.0
+
+[[species]]
+preset = "rnn1_200"
+brain_cost_per_tick = 0.019999999552965164

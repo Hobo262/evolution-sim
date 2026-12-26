@@ -1,0 +1,10 @@
+[package]
+name = "sim-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+eframe = "0.29"
+sim-core = { path = "../sim-core" }
+toml = "0.8"
